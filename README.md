@@ -12,6 +12,7 @@
 - Highly interested in low-level programming, embedded systems (Arduino/ESP32), and automation.
 - Always eager to understand how things work under the hood and optimize architectures.
 - Outside of coding, I enjoy digital illustration and listening to Vocaloid music.
+- Making a Balatro mod
 
 ---
 
